@@ -1,0 +1,8 @@
+const DATA=[
+{issue:'VOL. 19 · 2026-12-07',cat:'자동차',title:'Range Rover SV Aura',color:'#801C35',status:'원오프 사례 · 재검증 대기',signal:'Material Origin',summary:'보석에서 출발하는 색채와 소재의 통합.',insight:'핵심 소재의 감성을 외장과 금속 장식으로 확장하는 전략을 검토한다.',url:'https://www.ateliermbent.com/article/range-rover-sv-aura-ruby/'},
+{issue:'VOL. 19 · 2026-12-07',cat:'자동차',title:'Acura MDX Urban Spec',color:'#53585d',status:'양산 발표 사례 · 재검증 대기',signal:'CMF Segmentation',summary:'컬러와 마감 조합을 통한 트림 차별화.',insight:'동일 플랫폼에서 CMF 패키지의 상품성을 평가한다.',url:'https://www.acura.com/news-and-press'},
+{issue:'VOL. 19 · 2026-12-07',cat:'모바일',title:'Tactile Technology',color:'#52675e',status:'디자인 전략 제안',signal:'Color × Texture',summary:'저채도 컬러와 촉각적 경험의 결합.',insight:'후면과 프레임의 광택, 마찰, 온도감을 함께 평가한다.'},
+{issue:'VOL. 18 · 2026-11-30',cat:'소재',title:'CMF Material Library',color:'#786a58',status:'기존 브리핑 주제 · 재검증 대기',signal:'CMF as a Service',summary:'소재 라이브러리와 제조 컨설팅의 연결.',insight:'소재 검색부터 양산 검증까지 데이터 구조를 설계한다.',url:'https://m.etnews.com/20261125000233'},
+{issue:'VOL. 17 · 2026-11-23',cat:'소재',title:'Functional Surface',color:'#526c8a',status:'디자인 전략 제안',signal:'Surface × Function',summary:'표면 처리와 물리적 기능의 통합.',insight:'패턴과 표면 공정이 물성에 미치는 영향을 실험한다.'},
+{issue:'VOL. 16 · 2026-11-16',cat:'AI 연구',title:'Human–AI Verification',color:'#394d62',status:'연구 프레임워크 제안',signal:'Verifiable Design',summary:'인간의 감성적 의도와 AI 분석을 연결한다.',insight:'실물 측색, 전문가 평가, 공정 검증을 AI 결과와 비교한다.'}
+];
